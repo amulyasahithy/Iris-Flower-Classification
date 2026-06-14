@@ -25,8 +25,10 @@ K-Nearest Neighbors (KNN)
 The model achieves approximately 95–100% accuracy in classifying Iris flower species.
 
 # How to Run
+```bash
 pip install scikit-learn pandas matplotlib
 python iris_classification.py
+```
 
 # Author
 Amulya Sahithy Misra
